@@ -4,6 +4,7 @@ const student = {
   age: 13,
   marks: 83,
 };
+console.log(student);
 
 // 82. Student object ki saari properties print karo.
 console.log(student.name);
